@@ -1,0 +1,107 @@
+{
+  "sourceSha": "8563e9ae3f1f64bf00166d8b6bdfa2e5816e5f5e",
+  "note": "Aliases are caller-owned; proposed clones are expected to be new objects.",
+  "results": [
+    {
+      "label": "caller request bytes unchanged after output proposal",
+      "pass": true
+    },
+    {
+      "label": "proposal is a new top-level object",
+      "pass": true
+    },
+    {
+      "label": "candidate object detached",
+      "pass": true
+    },
+    {
+      "label": "final-output array detached in proposal",
+      "pass": true
+    },
+    {
+      "label": "aliased caller output array retains original values in proposal",
+      "pass": true
+    },
+    {
+      "label": "aliased referenceCandidate retains original candidate values",
+      "pass": true
+    },
+    {
+      "label": "exactly one output slot changed",
+      "pass": true
+    },
+    {
+      "label": "nested identity alias unchanged",
+      "pass": true
+    },
+    {
+      "label": "caller request bytes unchanged after component proposal",
+      "pass": true
+    },
+    {
+      "label": "component object detached in proposal",
+      "pass": true
+    },
+    {
+      "label": "input array detached in proposal",
+      "pass": true
+    },
+    {
+      "label": "aliased caller input array retains original values in proposal",
+      "pass": true
+    },
+    {
+      "label": "aliased caller component retains original values in proposal",
+      "pass": true
+    },
+    {
+      "label": "exactly one NAND input slot changed",
+      "pass": true
+    },
+    {
+      "label": "same binding returns the exact input object",
+      "pass": true
+    },
+    {
+      "label": "caller bytes unchanged after no-op",
+      "pass": true
+    },
+    {
+      "label": "mutating one proposal does not affect another proposal",
+      "pass": true
+    },
+    {
+      "label": "mutating proposals does not affect caller",
+      "pass": true
+    },
+    {
+      "label": "replace-and-revert byte parity",
+      "pass": true
+    },
+    {
+      "label": "proposal unaffected by later command-record mutation",
+      "pass": true
+    },
+    {
+      "label": "caller unaffected by command-record mutation",
+      "pass": true
+    },
+    {
+      "label": "accessor source rejected",
+      "pass": true
+    },
+    {
+      "label": "accessor not invoked",
+      "pass": true
+    },
+    {
+      "label": "caller unchanged after rejection",
+      "pass": true
+    },
+    {
+      "label": "pre-proposal canonical snapshot still matches original",
+      "pass": true
+    }
+  ],
+  "rejectedNativeResponse": "NOT_APPLICABLE_AT_B0: pure proposal receives no native response"
+}

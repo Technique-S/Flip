@@ -1,0 +1,156 @@
+{
+  "sourceSha": "8563e9ae3f1f64bf00166d8b6bdfa2e5816e5f5e",
+  "results": [
+    {
+      "caseId": "F2/plain",
+      "pass": true,
+      "accepted": true,
+      "shouldAccept": true
+    },
+    {
+      "caseId": "F2/object-literal prototype",
+      "pass": true,
+      "accepted": true,
+      "shouldAccept": true
+    },
+    {
+      "caseId": "F2/null prototype",
+      "pass": true,
+      "accepted": true,
+      "shouldAccept": true
+    },
+    {
+      "caseId": "F2/inherited + decoys",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/getter",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/symbol extra",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/non-enumerable extra",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/JSON own __proto__",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/computed __proto__",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/negative pin",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/bool pin",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/NaN pin",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/unsafe pin",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/missing pin",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/extra key",
+      "pass": true,
+      "accepted": false,
+      "shouldAccept": false
+    },
+    {
+      "caseId": "F2/getter not invoked",
+      "pass": true
+    },
+    {
+      "caseId": "F2/sparse tuple rejected",
+      "pass": true
+    },
+    {
+      "caseId": "F1/178 accepted",
+      "pass": true,
+      "n": 178,
+      "product": 64440,
+      "message": null
+    },
+    {
+      "caseId": "F1/179 exact diagnostic",
+      "pass": true,
+      "n": 179,
+      "product": 65160,
+      "message": "Edit not applied. Interactive capacity score 65,160 exceeds the limit of 65,000 (360 destination pins × 181 source pins; interactive pin table budget). Your accepted wiring is unchanged. UI limits are independent of native compiler and solver limits."
+    },
+    {
+      "caseId": "WB-01 exactly one slot",
+      "pass": true,
+      "diff": [
+        "component[1].inputs[0]"
+      ]
+    },
+    {
+      "caseId": "WB-01 other sections preserved",
+      "pass": true
+    },
+    {
+      "caseId": "WB-01 caller bytes unchanged",
+      "pass": true
+    },
+    {
+      "caseId": "WB-11 no-op identity",
+      "pass": true
+    },
+    {
+      "caseId": "WB-05 forward source rejected",
+      "pass": true
+    },
+    {
+      "caseId": "WB-09 REF input replacement",
+      "pass": true
+    },
+    {
+      "caseId": "WB-10 output slot replacement",
+      "pass": true
+    },
+    {
+      "caseId": "WB-06 fan-out allowed",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "passed": 27,
+    "total": 27
+  }
+}

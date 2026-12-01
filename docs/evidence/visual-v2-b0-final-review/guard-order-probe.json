@@ -1,0 +1,98 @@
+{
+  "sourceSha": "8563e9ae3f1f64bf00166d8b6bdfa2e5816e5f5e",
+  "note": "Metric-only instrumentation; no project transport change and no native claim.",
+  "cases": [
+    {
+      "label": "score 64,440 (178 NANDs)",
+      "accepted": true,
+      "serializationCalls": 1,
+      "message": null
+    },
+    {
+      "label": "score 65,000 exact limit shape",
+      "shape": {
+        "n": 3,
+        "external": 247,
+        "outputs": 254,
+        "p": 260,
+        "w": 250
+      }
+    },
+    {
+      "label": "score 65,000 exact limit",
+      "accepted": true,
+      "serializationCalls": 1,
+      "message": null
+    },
+    {
+      "label": "score 65,250 first reachable above limit shape",
+      "shape": {
+        "n": 3,
+        "external": 247,
+        "outputs": 255,
+        "p": 260,
+        "w": 250
+      }
+    },
+    {
+      "label": "score 65,250 first reachable above limit",
+      "accepted": false,
+      "serializationCalls": 0,
+      "message": "Edit not applied. Interactive capacity score 65,250 exceeds the limit of 65,000 (261 destination pins × 250 source pins; interactive pin table budget). Your accepted wiring is unchanged. UI limits are independent of native compiler and solver limits."
+    },
+    {
+      "label": "external inputs 255",
+      "accepted": true,
+      "serializationCalls": 1,
+      "message": null
+    },
+    {
+      "label": "external inputs 256",
+      "accepted": false,
+      "serializationCalls": 0,
+      "message": "Edit not applied. External input count 256 exceeds the interactive limit of 255. Your accepted wiring is unchanged. UI limits are independent of native compiler and solver limits."
+    },
+    {
+      "label": "outputs 255",
+      "accepted": true,
+      "serializationCalls": 1,
+      "message": null
+    },
+    {
+      "label": "outputs 256",
+      "accepted": false,
+      "serializationCalls": 0,
+      "message": "Edit not applied. Output count 256 exceeds the interactive limit of 255. Your accepted wiring is unchanged. UI limits are independent of native compiler and solver limits."
+    },
+    {
+      "label": "UTF-8 bytes 1,048,576",
+      "accepted": true,
+      "serializationCalls": 1,
+      "message": null
+    },
+    {
+      "label": "UTF-8 bytes 1,048,577",
+      "accepted": false,
+      "serializationCalls": 1,
+      "message": "Edit not applied. Full Execution UTF-8 size 1,048,577 bytes exceeds the 1 MiB interactive request limit (1,048,576 bytes). Your accepted wiring is unchanged. UI limits are independent of native compiler and solver limits."
+    },
+    {
+      "label": "UTF-8 bytes 1,048,576 multibyte",
+      "accepted": true,
+      "serializationCalls": 1,
+      "message": null
+    },
+    {
+      "label": "UTF-8 bytes 1,048,578 multibyte",
+      "accepted": false,
+      "serializationCalls": 1,
+      "message": "Edit not applied. Full Execution UTF-8 size 1,048,578 bytes exceeds the 1 MiB interactive request limit (1,048,576 bytes). Your accepted wiring is unchanged. UI limits are independent of native compiler and solver limits."
+    },
+    {
+      "label": "malformed source nOut fallback",
+      "accepted": true,
+      "serializationCalls": 1,
+      "message": null
+    }
+  ]
+}

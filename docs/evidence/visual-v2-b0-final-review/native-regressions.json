@@ -1,0 +1,195 @@
+{
+  "sourceSha": "8563e9ae3f1f64bf00166d8b6bdfa2e5816e5f5e",
+  "summary": {
+    "passed": 28,
+    "total": 28
+  },
+  "results": [
+    {
+      "case": "sample digest recorded",
+      "pass": true,
+      "detail": {
+        "sha256": "04f95a33102af727348b8f9aaa4a8f5e48778edaf8fe392c6877c947a764ee11"
+      }
+    },
+    {
+      "case": "compose deterministic",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "audited 81-byte netlist",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "exactly one slot changed",
+      "pass": true,
+      "detail": {
+        "diff": [
+          "component[1].inputs[0]"
+        ]
+      }
+    },
+    {
+      "case": "compose accepts one-slot proposal",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "dependencies preserved",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "replace and revert byte parity",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "fan-out / repeated source accepted",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "existing REF input accepted",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "output copy overhead",
+      "pass": true,
+      "detail": {
+        "gates": 4,
+        "bytes": 28
+      }
+    },
+    {
+      "case": "reject self",
+      "pass": true,
+      "detail": {
+        "code": "INVALID_INPUT",
+        "message": "('INVALID_INPUT', 'Invalid M3 request; source widths/maps must be explicit.')"
+      }
+    },
+    {
+      "case": "accepted request unchanged after self",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "reject forward",
+      "pass": true,
+      "detail": {
+        "code": "INVALID_INPUT",
+        "message": "('INVALID_INPUT', 'Invalid M3 request; source widths/maps must be explicit.')"
+      }
+    },
+    {
+      "case": "accepted request unchanged after forward",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "reject missing source",
+      "pass": true,
+      "detail": {
+        "code": "INVALID_INPUT",
+        "message": "('INVALID_INPUT', 'Invalid M3 request; source widths/maps must be explicit.')"
+      }
+    },
+    {
+      "case": "accepted request unchanged after missing source",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "reject external range",
+      "pass": true,
+      "detail": {
+        "code": "INVALID_INPUT",
+        "message": "('INVALID_INPUT', 'Invalid M3 request; source widths/maps must be explicit.')"
+      }
+    },
+    {
+      "case": "accepted request unchanged after external range",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "reject bool pin",
+      "pass": true,
+      "detail": {
+        "code": "INVALID_INPUT",
+        "message": "('INVALID_INPUT', 'Invalid M3 request; source widths/maps must be explicit.')"
+      }
+    },
+    {
+      "case": "accepted request unchanged after bool pin",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "reject extra pin field",
+      "pass": true,
+      "detail": {
+        "code": "INVALID_INPUT",
+        "message": "('INVALID_INPUT', 'Invalid M3 request; source widths/maps must be explicit.')"
+      }
+    },
+    {
+      "case": "accepted request unchanged after extra pin field",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "reject stateful source",
+      "pass": true,
+      "detail": {
+        "code": "INVALID_INPUT",
+        "message": "('INVALID_INPUT', 'Invalid M3 request; source widths/maps must be explicit.')"
+      }
+    },
+    {
+      "case": "accepted request unchanged after stateful source",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "reject LATCH kind",
+      "pass": true,
+      "detail": {
+        "code": "INVALID_INPUT",
+        "message": "('INVALID_INPUT', 'Invalid M3 request; source widths/maps must be explicit.')"
+      }
+    },
+    {
+      "case": "accepted request unchanged after LATCH kind",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "normalized key-order parity",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "case": "native accepts beyond UI budget",
+      "pass": true,
+      "detail": {
+        "sizes": [
+          {
+            "n": 178,
+            "product": 64440,
+            "gates": 178
+          },
+          {
+            "n": 179,
+            "product": 65160,
+            "gates": 179
+          }
+        ]
+      }
+    }
+  ]
+}
