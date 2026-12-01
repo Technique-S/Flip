@@ -23,7 +23,7 @@ The two post-review production fixes are independently verified at the exact hea
 Hosted exact-head CI is green on both OSes, local browser (89) and showcase (28) pass, lint/build/canonical parity/release/custody pass, and no schema/backend/fixture/trust file changed. Conditions to preserve at merge:
 
 1. Keep PR #15 draft/unmerged until the maintainer records this independent acceptance; do not merge from this review branch.
-2. Disclose that the local full Python run was not clean in a single invocation (see `CI_AND_CUSTODY_VERIFICATION.md`); hosted exact-head full suites are the reproducible green result.
+2. Retain Codex's historical 691-pass/11-fail local run and isolated retries without relabeling; this reviewer's independent single clean full run at the exact head was **702 passed in 732.85 s**, so no local Python uncertainty remains.
 3. Keep the captured-base transaction explicitly deferred to B1; do not treat pure `proposeReplaceBinding` as a committing transaction.
 4. Keep SEC-01 OPEN/HIGH and do not describe functional green as a security closure.
 

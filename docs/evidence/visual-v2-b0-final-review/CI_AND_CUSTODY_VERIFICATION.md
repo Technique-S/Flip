@@ -49,17 +49,21 @@ in 2051.05 s. The 11 failures are:
 - 4 agent-portable cases (`OPERATION_DEADLINE` / `BUDGET_EXHAUSTED` instead of COMPLETE/CANCELLED/STALE) plus one CLI/API reproduction-hash mismatch.
 
 All 11 passed in a **separate** 180.28 s retry at the implementation head. The
-original full-run M3/M4 acceptance reports remain FAIL and are retained. This is
-evidence of timing/resource sensitivity and is **not** a clean single 702-test
-local run. An independent full local run at the exact final head was started; its
-terminal result is recorded in `pytest-full-local.txt` and summarized in
-`FINAL_MERGE_RECOMMENDATION.md`. Isolated retries do not replace a clean full run.
+original full-run M3/M4 acceptance reports remain FAIL and are retained. That
+history is preserved, not relabeled.
+
+**Independent clean full run at the exact final head:** this reviewer executed
+`python -m pytest -q --tb=line` from `8563e9ae...` and observed
+**702 passed in 732.85 s (0:12:12), 0 failures**, recorded in
+`pytest-full-local.txt`. This is a single clean invocation at one exact head and
+supersedes the earlier local uncertainty for merge-readiness purposes; the older
+691/11 run and its isolated retries remain untouched as historical evidence.
 
 ## Custody / credential checks
 
-`scripts/check_m1_repository.py --require-clean` is to be executed on the final
-independent evidence commit (after this review's files are committed) and the
-result is recorded in `FINAL_MERGE_RECOMMENDATION.md`. Release trust/bootstrap,
-canonical parity and release-package integrity were independently executed above
-and passed. No wallet, signing, RPC expansion, broadcast, deployment or public
-solver hosting was performed; SEC-01 remains OPEN/HIGH.
+`python scripts/check_m1_repository.py --require-clean` was executed on the
+independent evidence commit `a0e739bbf566187ea89e734534b88caa59c2c359` (clean
+working tree) and returned **PASS**. Release trust/bootstrap, canonical parity
+and release-package integrity were independently executed above and passed. No
+wallet, signing, RPC expansion, broadcast, deployment or public solver hosting
+was performed; SEC-01 remains OPEN/HIGH.

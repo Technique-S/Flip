@@ -47,7 +47,7 @@ All other 80 changed files are new documentation under `docs/ux/visual-v2-b/impl
 
 1. No production defect found in the two post-review fixes. Both corrections are narrow and additive to the pure command boundary.
 2. The 65,001 exact score is not constructible under the ≤255 interface bounds (`65,001` has no factor pair with P=2n+O, W=n+E in range); the smallest reachable score above the limit is 65,250. The guard is strict `>65,000`, so the boundary is still exercised exactly.
-3. Local full Python at this final head was not a clean single run; Codex's retained 691-pass/11-fail run plus 11 isolated retries and hosted exact-head CI are evidence, not a substituted clean local run. Uncertainty is retained where appropriate.
+3. Codex's retained 691-pass/11-fail local Python run and 11 isolated retries are preserved as historical evidence. This reviewer's independent full run at the exact final head was clean: **702 passed in 732.85 s**, so the earlier local timing uncertainty is resolved without rewriting it.
 4. B1/B2 interaction, transaction and physical-device behavior remain unimplemented and untested; no B0 evidence may be read as closing them.
 
 **Overall verdict for this delta: CONDITIONAL PASS** — functional B0 correctness is established at the exact final head; merge readiness is gated by the retained local full-Python uncertainty and the formal B1 transaction authorization, not by a production defect.
